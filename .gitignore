@@ -1,4 +1,1 @@
 .lake/
-/build/
-*.olean
-scripts/__pycache__/
