@@ -12,29 +12,53 @@ A theorem's status is on its repo's `Theorem:` issue: `verified`, `parked` (with
 
 ## Theorems
 
-| Theorem | Repo | Gate |
-|---|---|---|
-| Irrationality of √2 | [`irrational-sqrt-two`](https://github.com/TuriMath/irrational-sqrt-two) | [CI](https://github.com/TuriMath/irrational-sqrt-two/actions/workflows/gate.yml) |
-| Sum of the first n numbers | [`sum-of-first-n`](https://github.com/TuriMath/sum-of-first-n) | [CI](https://github.com/TuriMath/sum-of-first-n/actions/workflows/gate.yml) |
-| Infinitude of primes | [`infinitude-of-primes`](https://github.com/TuriMath/infinitude-of-primes) | [CI](https://github.com/TuriMath/infinitude-of-primes/actions/workflows/gate.yml) |
-| Euclid's lemma | [`euclid-lemma`](https://github.com/TuriMath/euclid-lemma) | [CI](https://github.com/TuriMath/euclid-lemma/actions/workflows/gate.yml) |
-| Bézout's identity | [`bezout-identity`](https://github.com/TuriMath/bezout-identity) | [CI](https://github.com/TuriMath/bezout-identity/actions/workflows/gate.yml) |
-| Fundamental theorem of arithmetic | [`fundamental-theorem-arithmetic`](https://github.com/TuriMath/fundamental-theorem-arithmetic) | [CI](https://github.com/TuriMath/fundamental-theorem-arithmetic/actions/workflows/gate.yml) |
-| Pythagorean theorem | [`pythagorean-theorem`](https://github.com/TuriMath/pythagorean-theorem) | [CI](https://github.com/TuriMath/pythagorean-theorem/actions/workflows/gate.yml) |
-| Wilson's theorem | [`wilson-theorem`](https://github.com/TuriMath/wilson-theorem) | [CI](https://github.com/TuriMath/wilson-theorem/actions/workflows/gate.yml) |
-| Fermat's little theorem | [`fermat-little-theorem`](https://github.com/TuriMath/fermat-little-theorem) | [CI](https://github.com/TuriMath/fermat-little-theorem/actions/workflows/gate.yml) |
-| Binomial theorem | [`binomial-theorem`](https://github.com/TuriMath/binomial-theorem) | [CI](https://github.com/TuriMath/binomial-theorem/actions/workflows/gate.yml) |
-| Divergence of the harmonic series | [`harmonic-series-diverges`](https://github.com/TuriMath/harmonic-series-diverges) | [CI](https://github.com/TuriMath/harmonic-series-diverges/actions/workflows/gate.yml) |
-| Fermat's theorem on sums of two squares | [`fermat-two-squares`](https://github.com/TuriMath/fermat-two-squares) | [CI](https://github.com/TuriMath/fermat-two-squares/actions/workflows/gate.yml) |
-| Divergence of the sum of prime reciprocals | [`prime-reciprocals-diverge`](https://github.com/TuriMath/prime-reciprocals-diverge) | [CI](https://github.com/TuriMath/prime-reciprocals-diverge/actions/workflows/gate.yml) |
-| Basel problem | [`basel-problem`](https://github.com/TuriMath/basel-problem) | [CI](https://github.com/TuriMath/basel-problem/actions/workflows/gate.yml) |
-| AM–GM inequality | [`am-gm-inequality`](https://github.com/TuriMath/am-gm-inequality) | [CI](https://github.com/TuriMath/am-gm-inequality/actions/workflows/gate.yml) |
-| e is transcendental | [`e-is-transcendental`](https://github.com/TuriMath/e-is-transcendental) | [CI](https://github.com/TuriMath/e-is-transcendental/actions/workflows/gate.yml) |
-| Morley's trisector theorem | [`morley-trisector-theorem`](https://github.com/TuriMath/morley-trisector-theorem) | [CI](https://github.com/TuriMath/morley-trisector-theorem/actions/workflows/gate.yml) |
-| Desargues's theorem | [`desargues-theorem`](https://github.com/TuriMath/desargues-theorem) | [CI](https://github.com/TuriMath/desargues-theorem/actions/workflows/gate.yml) |
-| Feuerbach's theorem | [`feuerbach-theorem`](https://github.com/TuriMath/feuerbach-theorem) | [CI](https://github.com/TuriMath/feuerbach-theorem/actions/workflows/gate.yml) |
+| Theorem | Tier | Status | Repo | Gate |
+|---|---|---|---|---|
+| Bézout's identity | 0 | verified | [`bezout-identity`](https://github.com/TuriMath/bezout-identity) | [CI](https://github.com/TuriMath/bezout-identity/actions/workflows/gate.yml) |
+| Euclid's lemma | 0 | verified | [`euclid-lemma`](https://github.com/TuriMath/euclid-lemma) | [CI](https://github.com/TuriMath/euclid-lemma/actions/workflows/gate.yml) |
+| Fundamental theorem of arithmetic | 0 | verified | [`fundamental-theorem-arithmetic`](https://github.com/TuriMath/fundamental-theorem-arithmetic) | [CI](https://github.com/TuriMath/fundamental-theorem-arithmetic/actions/workflows/gate.yml) |
+| Infinitude of primes | 0 | verified | [`infinitude-of-primes`](https://github.com/TuriMath/infinitude-of-primes) | [CI](https://github.com/TuriMath/infinitude-of-primes/actions/workflows/gate.yml) |
+| Irrationality of √2 | 0 | verified | [`irrational-sqrt-two`](https://github.com/TuriMath/irrational-sqrt-two) | [CI](https://github.com/TuriMath/irrational-sqrt-two/actions/workflows/gate.yml) |
+| Pythagorean theorem | 0 | verified | [`pythagorean-theorem`](https://github.com/TuriMath/pythagorean-theorem) | [CI](https://github.com/TuriMath/pythagorean-theorem/actions/workflows/gate.yml) |
+| Sum of the first n numbers | 0 | verified | [`sum-of-first-n`](https://github.com/TuriMath/sum-of-first-n) | [CI](https://github.com/TuriMath/sum-of-first-n/actions/workflows/gate.yml) |
+| AM–GM inequality | 1 | verified | [`am-gm-inequality`](https://github.com/TuriMath/am-gm-inequality) | [CI](https://github.com/TuriMath/am-gm-inequality/actions/workflows/gate.yml) |
+| Basel problem (ζ(2) = π²/6) | 1 | verified | [`basel-problem`](https://github.com/TuriMath/basel-problem) | [CI](https://github.com/TuriMath/basel-problem/actions/workflows/gate.yml) |
+| Binomial theorem | 1 | verified | [`binomial-theorem`](https://github.com/TuriMath/binomial-theorem) | [CI](https://github.com/TuriMath/binomial-theorem/actions/workflows/gate.yml) |
+| Divergence of the harmonic series | 1 | verified | [`harmonic-series-diverges`](https://github.com/TuriMath/harmonic-series-diverges) | [CI](https://github.com/TuriMath/harmonic-series-diverges/actions/workflows/gate.yml) |
+| Divergence of the sum of prime reciprocals | 1 | verified | [`prime-reciprocals-diverge`](https://github.com/TuriMath/prime-reciprocals-diverge) | [CI](https://github.com/TuriMath/prime-reciprocals-diverge/actions/workflows/gate.yml) |
+| Divergence of the sum of prime reciprocals (second run of the same theorem) | 1 | verified | [`sum-of-prime-reciprocals`](https://github.com/TuriMath/sum-of-prime-reciprocals) | [CI](https://github.com/TuriMath/sum-of-prime-reciprocals/actions/workflows/gate.yml) |
+| Euler's ζ(2) = π²/6 (second run of the Basel problem) | 1 | verified | [`zeta-two`](https://github.com/TuriMath/zeta-two) | [CI](https://github.com/TuriMath/zeta-two/actions/workflows/gate.yml) |
+| Fermat's little theorem | 1 | verified | [`fermat-little-theorem`](https://github.com/TuriMath/fermat-little-theorem) | [CI](https://github.com/TuriMath/fermat-little-theorem/actions/workflows/gate.yml) |
+| Fermat's theorem on sums of two squares | 1 | verified | [`fermat-two-squares`](https://github.com/TuriMath/fermat-two-squares) | [CI](https://github.com/TuriMath/fermat-two-squares/actions/workflows/gate.yml) |
+| Wilson's theorem | 1 | verified | [`wilson-theorem`](https://github.com/TuriMath/wilson-theorem) | [CI](https://github.com/TuriMath/wilson-theorem/actions/workflows/gate.yml) |
+| Desargues's theorem | 2 | verified | [`desargues-theorem`](https://github.com/TuriMath/desargues-theorem) | [CI](https://github.com/TuriMath/desargues-theorem/actions/workflows/gate.yml) |
+| e is transcendental | 2 | verified | [`e-is-transcendental`](https://github.com/TuriMath/e-is-transcendental) | [CI](https://github.com/TuriMath/e-is-transcendental/actions/workflows/gate.yml) |
+| Feuerbach's theorem | 2 | verified | [`feuerbach-theorem`](https://github.com/TuriMath/feuerbach-theorem) | [CI](https://github.com/TuriMath/feuerbach-theorem/actions/workflows/gate.yml) |
+| Impossibility of trisecting the angle and doubling the cube | 2 | verified | [`angle-trisection-cube-doubling`](https://github.com/TuriMath/angle-trisection-cube-doubling) | [CI](https://github.com/TuriMath/angle-trisection-cube-doubling/actions/workflows/gate.yml) |
+| Morley's trisector theorem | 2 | verified | [`morley-trisector-theorem`](https://github.com/TuriMath/morley-trisector-theorem) | [CI](https://github.com/TuriMath/morley-trisector-theorem/actions/workflows/gate.yml) |
+| Pascal's hexagon theorem | 2 | verified | [`pascal-hexagon-theorem`](https://github.com/TuriMath/pascal-hexagon-theorem) | [CI](https://github.com/TuriMath/pascal-hexagon-theorem/actions/workflows/gate.yml) |
+| Ramsey's theorem | 2 | verified | [`ramsey-theorem`](https://github.com/TuriMath/ramsey-theorem) | [CI](https://github.com/TuriMath/ramsey-theorem/actions/workflows/gate.yml) |
+| π is transcendental | 2 | verified | [`pi-is-transcendental`](https://github.com/TuriMath/pi-is-transcendental) | [CI](https://github.com/TuriMath/pi-is-transcendental/actions/workflows/gate.yml) |
+| Hermite–Lindemann theorem | 2 | parked | [`hermite-lindemann-theorem`](https://github.com/TuriMath/hermite-lindemann-theorem) | [CI](https://github.com/TuriMath/hermite-lindemann-theorem/actions/workflows/gate.yml) |
+| Abel's binomial theorem | 3 | verified | [`abel-binomial-theorem`](https://github.com/TuriMath/abel-binomial-theorem) | [CI](https://github.com/TuriMath/abel-binomial-theorem/actions/workflows/gate.yml) |
+| Bendixson–Dulac theorem | 3 | verified | [`bendixson-dulac-theorem`](https://github.com/TuriMath/bendixson-dulac-theorem) | [CI](https://github.com/TuriMath/bendixson-dulac-theorem/actions/workflows/gate.yml) |
+| Brianchon's theorem | 3 | verified | [`brianchon-theorem`](https://github.com/TuriMath/brianchon-theorem) | [CI](https://github.com/TuriMath/brianchon-theorem/actions/workflows/gate.yml) |
+| Denjoy's theorem on rotation number | 3 | verified | [`denjoy-rotation-number-theorem`](https://github.com/TuriMath/denjoy-rotation-number-theorem) | [CI](https://github.com/TuriMath/denjoy-rotation-number-theorem/actions/workflows/gate.yml) |
+| Denjoy–Luzin theorem | 3 | verified | [`denjoy-luzin-theorem`](https://github.com/TuriMath/denjoy-luzin-theorem) | [CI](https://github.com/TuriMath/denjoy-luzin-theorem/actions/workflows/gate.yml) |
+| Floquet's theorem | 3 | verified | [`floquet-theorem`](https://github.com/TuriMath/floquet-theorem) | [CI](https://github.com/TuriMath/floquet-theorem/actions/workflows/gate.yml) |
+| Jordan curve theorem | 3 | verified | [`jordan-curve-theorem`](https://github.com/TuriMath/jordan-curve-theorem) | [CI](https://github.com/TuriMath/jordan-curve-theorem/actions/workflows/gate.yml) |
+| Kharitonov's theorem | 3 | verified | [`kharitonov-theorem`](https://github.com/TuriMath/kharitonov-theorem) | [CI](https://github.com/TuriMath/kharitonov-theorem/actions/workflows/gate.yml) |
+| Liénard's theorem | 3 | verified | [`lienard-theorem`](https://github.com/TuriMath/lienard-theorem) | [CI](https://github.com/TuriMath/lienard-theorem/actions/workflows/gate.yml) |
+| Poincaré–Bendixson theorem | 3 | verified | [`poincare-bendixson-theorem`](https://github.com/TuriMath/poincare-bendixson-theorem) | [CI](https://github.com/TuriMath/poincare-bendixson-theorem/actions/workflows/gate.yml) |
+| Steiner–Lehmus theorem | 3 | verified | [`steiner-lehmus-theorem`](https://github.com/TuriMath/steiner-lehmus-theorem) | [CI](https://github.com/TuriMath/steiner-lehmus-theorem/actions/workflows/gate.yml) |
+| Vitali–Hahn–Saks theorem | 3 | verified | [`vitali-hahn-saks-theorem`](https://github.com/TuriMath/vitali-hahn-saks-theorem) | [CI](https://github.com/TuriMath/vitali-hahn-saks-theorem/actions/workflows/gate.yml) |
+| Denjoy–Carleman theorem | 3 | in progress: prove | [`denjoy-carleman-theorem`](https://github.com/TuriMath/denjoy-carleman-theorem) | [CI](https://github.com/TuriMath/denjoy-carleman-theorem/actions/workflows/gate.yml) |
+| Hartman–Grobman theorem | 3 | in progress: prove | [`hartman-grobman-theorem`](https://github.com/TuriMath/hartman-grobman-theorem) | [CI](https://github.com/TuriMath/hartman-grobman-theorem/actions/workflows/gate.yml) |
+| Levitzky's theorem | 3 | in progress: formalize | [`levitzky-theorem`](https://github.com/TuriMath/levitzky-theorem) | [CI](https://github.com/TuriMath/levitzky-theorem/actions/workflows/gate.yml) |
+| Lukacs's proportion-sum independence theorem | 3 | in progress: formalize | [`lukacs-proportion-sum-theorem`](https://github.com/TuriMath/lukacs-proportion-sum-theorem) | [CI](https://github.com/TuriMath/lukacs-proportion-sum-theorem/actions/workflows/gate.yml) |
+| Tennenbaum's theorem | 3 | in progress: formalize | [`tennenbaum-theorem`](https://github.com/TuriMath/tennenbaum-theorem) | [CI](https://github.com/TuriMath/tennenbaum-theorem/actions/workflows/gate.yml) |
 
-The queue of planned theorems is in [`docs/queue/`](docs/queue); the plan and its progress are in issue [#2](https://github.com/TuriMath/theorems/issues/2).
+Status is as of 2026-12-02; the live status is always the repo's `Theorem:` issue. Tier 0–1 are calibration (already in Mathlib, re-proved to test the pipeline). Tier 3 items are from the Lean community's 1000+ "missing" list, and each issue records the prior-work search behind "first in Lean". The Phase 1 calibration queue is in [`docs/queue/`](docs/queue) (issue [#2](https://github.com/TuriMath/theorems/issues/2)).
 
 ## Archive
 
