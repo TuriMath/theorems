@@ -58,7 +58,7 @@ A theorem's status is on its repo's `Theorem:` issue: `verified`, `parked` (with
 | Lukacs's proportion-sum independence theorem | 3 | in progress: formalize | [`lukacs-proportion-sum-theorem`](https://github.com/TuriMath/lukacs-proportion-sum-theorem) | [CI](https://github.com/TuriMath/lukacs-proportion-sum-theorem/actions/workflows/gate.yml) |
 | Tennenbaum's theorem | 3 | in progress: formalize | [`tennenbaum-theorem`](https://github.com/TuriMath/tennenbaum-theorem) | [CI](https://github.com/TuriMath/tennenbaum-theorem/actions/workflows/gate.yml) |
 
-Status is as of 2026-12-02; the live status is always the repo's `Theorem:` issue. Tier 0–1 are calibration (already in Mathlib, re-proved to test the pipeline). Tier 3 items are from the Lean community's 1000+ "missing" list, and each issue records the prior-work search behind "first in Lean". The Phase 1 calibration queue is in [`docs/queue/`](docs/queue) (issue [#2](https://github.com/TuriMath/theorems/issues/2)).
+Status is as of 2026-12-02; the live status is the repo's `Theorem:` issue (except irrational-sqrt-two, sum-of-first-n and infinitude-of-primes, whose issues are [#1](https://github.com/TuriMath/theorems/issues/1), [#7](https://github.com/TuriMath/theorems/issues/7) and [#6](https://github.com/TuriMath/theorems/issues/6) here). Tier 0–1 are calibration (already in Mathlib, re-proved to test the pipeline). Tier 3 items are from the Lean community's 1000+ "missing" list, and each issue records the prior-work search behind "first in Lean". The Phase 1 calibration queue is in [`docs/queue/`](docs/queue) (issue [#2](https://github.com/TuriMath/theorems/issues/2)).
 
 ## Archive
 
